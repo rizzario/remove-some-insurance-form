@@ -1,10 +1,8 @@
+// vite.config.js
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
-
-// IMPORTANT: replace with your repo name if deploying later
 export default defineConfig({
   plugins: [react()],
-  base: "/beautiful-insurance-form/",
+  base: "/remove-some-insurance-form/",
+  build: { outDir: "docs" },     // <- put build into /docs
 });
-// End of vite.config.js
-// --- IGNORE ---

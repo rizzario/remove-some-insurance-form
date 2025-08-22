@@ -68,7 +68,7 @@ const initialData = {
   seats: "",
   fuel: "",
   listPrice: "",
-  licensePlate: "",
+  // licensePlate: "",
   annualMileage: "",
   // Insurant
   firstName: "",
@@ -439,14 +439,14 @@ export default function App() {
                       onChange={(e) => update("listPrice", e.target.value)}
                     />
                   </Field>
-                  <Field label="License plate number" htmlFor="licensePlate" help="Optional">
+                  {/* <Field label="License plate number" htmlFor="licensePlate" help="Optional">
                     <Input
                       id="licensePlate"
                       placeholder="e.g., ABC‑1234"
                       value={data.licensePlate}
                       onChange={(e) => update("licensePlate", e.target.value)}
                     />
-                  </Field>
+                  </Field> */}
                   <Field label="Annual mileage (km)" htmlFor="annualMileage" required>
                     <Input
                       id="annualMileage"
